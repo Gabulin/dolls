@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="css/simplebar.css">
+	<link rel="stylesheet" href="css/style.min.css">
+	<title>Document</title>
+</head>
+<body>
+
+<div class="wrapper" >
+<header class="header" >
+	<div class="container" >
+		<div class="header__body" >
+			<a class="logo" href="#">
+				<img class="logo__img" src="images/logo.svg" alt="logo">
+			</a>
+			<div class="header__box" >
+				<a class="header__box-link" href="#">Личный кабинет</a>
+				<button class="header__btn-open" type="button" >
+					<span></span>
+					<span></span>
+				</button>
+				<button class="header__btn-close" type="button" >
+					<span></span>
+					<span></span>
+				</button>
+			</div>
+		</div>
+	</div>
+	<div class="header__wrapper" data-simplebar >
+		<div class="container" >
+			<nav class="breadcrumbs" >
+				<ul class="breadcrumbs__list" >
+					<li class="breadcrumbs__list-item" >
+						<span class="breadcrumbs__list-current">Меню</span>
+					</li>
+				</ul>
+			</nav>
+			<div class="header__inner" >
+				<nav class="menu" >
+					<ul class="menu__list" >
+						<li><a href="about.html">О клубе</a></li>
+						<li><a href="girls.html">Девушки</a></li>
+						<li><a href="events.html">События</a></li>
+						<li><a href="order.html">Заказать стриптиз</a></li>
+						<li><a href="publications.html">Публикации</a></li>
+					</ul>
+				</nav>
+				<div class="header__contacts" >
+					<a class="header__contacts-phone" href="tel:+73842771771">771-771</a>
+					<span class="header__contacts-street" >Кемерово, Советский 23</span>
+					<time class="header__contacts-time" datetime="22:00/6:00">Ежедневно с 22:00 до 6:00</time>
+					<div class="header__contacts-socials" >
+						<a class="header__contacts-link link-arrow" href="#" target="_blank" >
+							Telegram
+							<svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+								<g>
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M24 1.46055C24 1.07319 23.8463 0.701692 23.5726 0.427785C23.2989 0.153879 22.9277 0 22.5407 0H5.02919C4.64217 0 4.27099 0.153879 3.99732 0.427785C3.72365 0.701692 3.5699 1.07319 3.5699 1.46055C3.5699 1.84791 3.72365 2.21941 3.99732 2.49331C4.27099 2.76722 4.64217 2.9211 5.02919 2.9211H19.018L0.427956 21.5035C0.292277 21.6393 0.184651 21.8005 0.111222 21.978C0.0377935 22.1554 0 22.3456 0 22.5376C0 22.7297 0.0377935 22.9198 0.111222 23.0972C0.184651 23.2747 0.292277 23.4359 0.427956 23.5717C0.563635 23.7075 0.72471 23.8152 0.901983 23.8887C1.07926 23.9622 1.26926 24 1.46114 24C1.65302 24 1.84302 23.9622 2.02029 23.8887C2.19756 23.8152 2.35864 23.7075 2.49432 23.5717L21.0814 4.98632V18.9871C21.0814 19.3745 21.2352 19.746 21.5088 20.0199C21.7825 20.2938 22.1537 20.4477 22.5407 20.4477C22.9277 20.4477 23.2989 20.2938 23.5726 20.0199C23.8463 19.746 24 19.3745 24 18.9871V1.46055Z" fill="#F4F4F4"/>
+								</g>
+							</svg>
+						</a>
+						<a class="header__contacts-link link-arrow" href="#" target="_blank" >
+							Whatsapp
+							<svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+								<g>
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M24 1.46055C24 1.07319 23.8463 0.701692 23.5726 0.427785C23.2989 0.153879 22.9277 0 22.5407 0H5.02919C4.64217 0 4.27099 0.153879 3.99732 0.427785C3.72365 0.701692 3.5699 1.07319 3.5699 1.46055C3.5699 1.84791 3.72365 2.21941 3.99732 2.49331C4.27099 2.76722 4.64217 2.9211 5.02919 2.9211H19.018L0.427956 21.5035C0.292277 21.6393 0.184651 21.8005 0.111222 21.978C0.0377935 22.1554 0 22.3456 0 22.5376C0 22.7297 0.0377935 22.9198 0.111222 23.0972C0.184651 23.2747 0.292277 23.4359 0.427956 23.5717C0.563635 23.7075 0.72471 23.8152 0.901983 23.8887C1.07926 23.9622 1.26926 24 1.46114 24C1.65302 24 1.84302 23.9622 2.02029 23.8887C2.19756 23.8152 2.35864 23.7075 2.49432 23.5717L21.0814 4.98632V18.9871C21.0814 19.3745 21.2352 19.746 21.5088 20.0199C21.7825 20.2938 22.1537 20.4477 22.5407 20.4477C22.9277 20.4477 23.2989 20.2938 23.5726 20.0199C23.8463 19.746 24 19.3745 24 18.9871V1.46055Z" fill="#F4F4F4"/>
+								</g>
+							</svg>
+						</a>
+						<a class="header__contacts-link link-arrow" href="#" target="_blank" >
+							Vkontakte
+							<svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+								<g>
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M24 1.46055C24 1.07319 23.8463 0.701692 23.5726 0.427785C23.2989 0.153879 22.9277 0 22.5407 0H5.02919C4.64217 0 4.27099 0.153879 3.99732 0.427785C3.72365 0.701692 3.5699 1.07319 3.5699 1.46055C3.5699 1.84791 3.72365 2.21941 3.99732 2.49331C4.27099 2.76722 4.64217 2.9211 5.02919 2.9211H19.018L0.427956 21.5035C0.292277 21.6393 0.184651 21.8005 0.111222 21.978C0.0377935 22.1554 0 22.3456 0 22.5376C0 22.7297 0.0377935 22.9198 0.111222 23.0972C0.184651 23.2747 0.292277 23.4359 0.427956 23.5717C0.563635 23.7075 0.72471 23.8152 0.901983 23.8887C1.07926 23.9622 1.26926 24 1.46114 24C1.65302 24 1.84302 23.9622 2.02029 23.8887C2.19756 23.8152 2.35864 23.7075 2.49432 23.5717L21.0814 4.98632V18.9871C21.0814 19.3745 21.2352 19.746 21.5088 20.0199C21.7825 20.2938 22.1537 20.4477 22.5407 20.4477C22.9277 20.4477 23.2989 20.2938 23.5726 20.0199C23.8463 19.746 24 19.3745 24 18.9871V1.46055Z" fill="#F4F4F4"/>
+								</g>
+							</svg>
+						</a>
+					</div>
+				</div>
+			</div>
+			<div class="header__bottom" >
+				<a class="header__bottom-link link-arrow" href="#">
+					Забронировать
+					<svg width="47" height="47" viewBox="0 0 47 47" fill="none">
+						<g>
+							<path fill-rule="evenodd" clip-rule="evenodd" d="M47 2.86024C47 2.10166 46.6989 1.37415 46.163 0.837746C45.627 0.301347 44.9001 0 44.1422 0H9.84884C9.09091 0 8.36403 0.301347 7.82809 0.837746C7.29215 1.37415 6.99106 2.10166 6.99106 2.86024C6.99106 3.61883 7.29215 4.34634 7.82809 4.88274C8.36403 5.41914 9.09091 5.72049 9.84884 5.72049H37.2435L0.838081 42.1111C0.572377 42.377 0.361609 42.6927 0.217811 43.0402C0.0740122 43.3877 0 43.7601 0 44.1361C0 44.5122 0.0740122 44.8846 0.217811 45.2321C0.361609 45.5796 0.572377 45.8953 0.838081 46.1612C1.10379 46.4271 1.41922 46.6381 1.76638 46.782C2.11354 46.9259 2.48563 47 2.86139 47C3.23715 47 3.60924 46.9259 3.9564 46.782C4.30356 46.6381 4.619 46.4271 4.8847 46.1612L41.2844 9.76487V37.1832C41.2844 37.9417 41.5855 38.6693 42.1215 39.2057C42.6574 39.7421 43.3843 40.0434 44.1422 40.0434C44.9001 40.0434 45.627 39.7421 46.163 39.2057C46.6989 38.6693 47 37.9417 47 37.1832V2.86024Z" fill="#F4F4F4"/>
+						</g>
+					</svg>
+				</a>
+				<img class="header__bottom-qr" src="images/header-qr.png" alt="qr">
+			</div>
+		</div>
+	</div>
+</header>
+<main class="main" >
+	<div class="cursor-order" >
+		<p class="link-arrow">
+			Забронировать
+			<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+				<g>
+					<path fill-rule="evenodd" clip-rule="evenodd" d="M24 1.46055C24 1.07319 23.8463 0.701692 23.5726 0.427785C23.2989 0.153879 22.9277 0 22.5407 0H5.02919C4.64217 0 4.27099 0.153879 3.99732 0.427785C3.72365 0.701692 3.5699 1.07319 3.5699 1.46055C3.5699 1.84791 3.72365 2.21941 3.99732 2.49331C4.27099 2.76722 4.64217 2.9211 5.02919 2.9211H19.018L0.427956 21.5035C0.292277 21.6393 0.184651 21.8005 0.111222 21.978C0.0377935 22.1554 0 22.3456 0 22.5376C0 22.7297 0.0377935 22.9198 0.111222 23.0972C0.184651 23.2747 0.292277 23.4359 0.427956 23.5717C0.563635 23.7075 0.72471 23.8152 0.901983 23.8887C1.07926 23.9622 1.26926 24 1.46114 24C1.65302 24 1.84302 23.9622 2.02029 23.8887C2.19756 23.8152 2.35864 23.7075 2.49432 23.5717L21.0814 4.98632V18.9871C21.0814 19.3745 21.2352 19.746 21.5088 20.0199C21.7825 20.2938 22.1537 20.4477 22.5407 20.4477C22.9277 20.4477 23.2989 20.2938 23.5726 20.0199C23.8463 19.746 24 19.3745 24 18.9871V1.46055Z" fill="#F4F4F4"/>
+				</g>
+			</svg>
+		</p>
+	</div>
+	<section class="hero" >
+		<video muted autoplay loop playsinline >
+			<source src="video/av.mp4" type="video/mp4" >
+		</video>
+		<div class="container" >
+			<div class="hero__inner" >
+				<div class="hero__content" >
+					<h1>Lorem dolor ipsum dolor</h1>
+					<p>Lorem ipsum dolor sit amet consectetur. Facilisi eget dolor tortor tincidunt suspendisse praesent elit elementum mattis.</p>
+				</div>
+				<a class="link-arrow" href="#">
+					Забронировать
+					<svg width="47" height="47" viewBox="0 0 47 47" fill="none">
+						<g>
+							<path fill-rule="evenodd" clip-rule="evenodd" d="M47 2.86024C47 2.10166 46.6989 1.37415 46.163 0.837746C45.627 0.301347 44.9001 0 44.1422 0H9.84884C9.09091 0 8.36403 0.301347 7.82809 0.837746C7.29215 1.37415 6.99106 2.10166 6.99106 2.86024C6.99106 3.61883 7.29215 4.34634 7.82809 4.88274C8.36403 5.41914 9.09091 5.72049 9.84884 5.72049H37.2435L0.838081 42.1111C0.572377 42.377 0.361609 42.6927 0.217811 43.0402C0.0740122 43.3877 0 43.7601 0 44.1361C0 44.5122 0.0740122 44.8846 0.217811 45.2321C0.361609 45.5796 0.572377 45.8953 0.838081 46.1612C1.10379 46.4271 1.41922 46.6381 1.76638 46.782C2.11354 46.9259 2.48563 47 2.86139 47C3.23715 47 3.60924 46.9259 3.9564 46.782C4.30356 46.6381 4.619 46.4271 4.8847 46.1612L41.2844 9.76487V37.1832C41.2844 37.9417 41.5855 38.6693 42.1215 39.2057C42.6574 39.7421 43.3843 40.0434 44.1422 40.0434C44.9001 40.0434 45.627 39.7421 46.163 39.2057C46.6989 38.6693 47 37.9417 47 37.1832V2.86024Z" fill="#F4F4F4"/>
+						</g>
+					</svg>
+				</a>
+			</div>
+		</div>
+	</section>
+	<section class="taxi" >
+		<div class="container" >
+			<div class="taxi__decor" >
+				<img data-src="images/taxi.webp" alt="img">
+			</div>
+			<div class="taxi__inner" >
+				<div class="taxi__content" >
+					<h2 class="title ">Вызов такси</h2>
+					<p>Lorem ipsum dolor sit amet consectetur. In quisque eu accumsan tortor. Tempor id erat nec commodo facilisi dui non dignissim. </p>
+					<a class="link-arrow" href="#">
+						Вызов такси
+						<svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+							<g>
+								<path fill-rule="evenodd" clip-rule="evenodd" d="M24 1.46055C24 1.07319 23.8463 0.701692 23.5726 0.427785C23.2989 0.153879 22.9277 0 22.5407 0H5.02919C4.64217 0 4.27099 0.153879 3.99732 0.427785C3.72365 0.701692 3.5699 1.07319 3.5699 1.46055C3.5699 1.84791 3.72365 2.21941 3.99732 2.49331C4.27099 2.76722 4.64217 2.9211 5.02919 2.9211H19.018L0.427956 21.5035C0.292277 21.6393 0.184651 21.8005 0.111222 21.978C0.0377935 22.1554 0 22.3456 0 22.5376C0 22.7297 0.0377935 22.9198 0.111222 23.0972C0.184651 23.2747 0.292277 23.4359 0.427956 23.5717C0.563635 23.7075 0.72471 23.8152 0.901983 23.8887C1.07926 23.9622 1.26926 24 1.46114 24C1.65302 24 1.84302 23.9622 2.02029 23.8887C2.19756 23.8152 2.35864 23.7075 2.49432 23.5717L21.0814 4.98632V18.9871C21.0814 19.3745 21.2352 19.746 21.5088 20.0199C21.7825 20.2938 22.1537 20.4477 22.5407 20.4477C22.9277 20.4477 23.2989 20.2938 23.5726 20.0199C23.8463 19.746 24 19.3745 24 18.9871V1.46055Z" fill="#F4F4F4"/>
+							</g>
+						</svg>
+					</a>
+				</div>
+			</div>
+		</div>
+	</section>
+	<div class="block-girls" >
+		<div class="container" >
+			<div class="block-girls__info" >
+				<p>Lorem ipsum dolor sit amet consectetur. Metus etiam purus eleifend tempus dictum. Sapien ut posuere faucibus ultricies. Urna magna faucibus purus enim gravida vel platea. Ut praesent dictum nam sem blandit et. Enim pulvinar ipsum justo purus placerat. Neque nec sapien ac sagittis purus lectus.</p>
+				<a class="link-arrow" href="#">
+					Девушки
+					<svg width="47" height="47" viewBox="0 0 47 47" fill="none">
+						<g>
+							<path fill-rule="evenodd" clip-rule="evenodd" d="M47 2.86024C47 2.10166 46.6989 1.37415 46.163 0.837746C45.627 0.301347 44.9001 0 44.1422 0H9.84884C9.09091 0 8.36403 0.301347 7.82809 0.837746C7.29215 1.37415 6.99106 2.10166 6.99106 2.86024C6.99106 3.61883 7.29215 4.34634 7.82809 4.88274C8.36403 5.41914 9.09091 5.72049 9.84884 5.72049H37.2435L0.838081 42.1111C0.572377 42.377 0.361609 42.6927 0.217811 43.0402C0.0740122 43.3877 0 43.7601 0 44.1361C0 44.5122 0.0740122 44.8846 0.217811 45.2321C0.361609 45.5796 0.572377 45.8953 0.838081 46.1612C1.10379 46.4271 1.41922 46.6381 1.76638 46.782C2.11354 46.9259 2.48563 47 2.86139 47C3.23715 47 3.60924 46.9259 3.9564 46.782C4.30356 46.6381 4.619 46.4271 4.8847 46.1612L41.2844 9.76487V37.1832C41.2844 37.9417 41.5855 38.6693 42.1215 39.2057C42.6574 39.7421 43.3843 40.0434 44.1422 40.0434C44.9001 40.0434 45.627 39.7421 46.163 39.2057C46.6989 38.6693 47 37.9417 47 37.1832V2.86024Z" fill="#F4F4F4"/>
+						</g>
+					</svg>
+				</a>
+			</div>
+		</div>
+		<div class="container-fluid" >
+			<div class="block-girls__cards" >
+				<div class="block-girls__card" >
+					<img data-src="images/girls/img1.webp" alt="img">
+				</div>
+				<div class="block-girls__card" >
+					<img data-src="images/girls/img3.webp" alt="img">
+				</div>
+				<div class="block-girls__card" >
+					<img data-src="images/girls/img2.webp" alt="img">
+				</div>
+				<div class="block-girls__card" >
+					<img data-src="images/girls/img5.webp" alt="img">
+				</div>
+				<div class="block-girls__card" >
+					<img data-src="images/girls/img4.webp" alt="img">
+				</div>
+			</div>
+		</div>
+	</div>
+	<section class="offer" >
+		<div class="container" >
+			<div class="offer__decor-logo" style="background-image: url('images/icons/icons-logo.svg');" ></div>
+			<div class="offer__items" >
+				<div class="offer__item" >
+					<img src="images/icons/4.svg" alt="icon">
+					<div class="offer__item-info" >
+						<h5>эксклюзивное шоу</h5>
+						<p>Lorem ipsum dolor sit amet consectetur. Metus etiam purus eleifend tempus dictum. Sapien ut posuere faucibus ultricies.</p>
+					</div>
+				</div>
+				<div class="offer__item" >
+					<img src="images/icons/6.svg" alt="icon">
+					<div class="offer__item-info" >
+						<h5>приват-комнаты</h5>
+						<p>Lorem ipsum dolor sit amet consectetur. Metus etiam purus eleifend tempus dictum. Sapien ut posuere faucibus ultricies.</p>
+					</div>
+				</div>
+				<div class="offer__item" >
+					<img src="images/icons/3.svg" alt="icon">
+					<div class="offer__item-info" >
+						<h5>караоке</h5>
+						<p>Lorem ipsum dolor sit amet consectetur. Metus etiam purus eleifend tempus dictum. Sapien ut posuere faucibus ultricies.</p>
+					</div>
+				</div>
+				<div class="offer__item" >
+					<img src="images/icons/1.svg" alt="icon">
+					<div class="offer__item-info" >
+						<h5>клубная карта</h5>
+						<p>Lorem ipsum dolor sit amet consectetur. Metus etiam purus eleifend tempus dictum. Sapien ut posuere faucibus ultricies.</p>
+					</div>
+				</div>
+				<div class="offer__item" >
+					<img src="images/icons/5.svg" alt="icon">
+					<div class="offer__item-info" >
+						<h5>конфиденциальность</h5>
+						<p>Lorem ipsum dolor sit amet consectetur. Metus etiam purus eleifend tempus dictum. Sapien ut posuere faucibus ultricies.</p>
+					</div>
+				</div>
+				<div class="offer__item" >
+					<img src="images/icons/2.svg" alt="icon">
+					<div class="offer__item-info" >
+						<h5>крэйзи-меню</h5>
+						<p>Lorem ipsum dolor sit amet consectetur. Metus etiam purus eleifend tempus dictum. Sapien ut posuere faucibus ultricies.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="section-events" >
+		<div class="container" >
+			<a class="section-events__link link-arrow" href="#">
+				События
+				<svg width="47" height="47" viewBox="0 0 47 47" fill="none">
+					<g>
+						<path fill-rule="evenodd" clip-rule="evenodd" d="M47 2.86024C47 2.10166 46.6989 1.37415 46.163 0.837746C45.627 0.301347 44.9001 0 44.1422 0H9.84884C9.09091 0 8.36403 0.301347 7.82809 0.837746C7.29215 1.37415 6.99106 2.10166 6.99106 2.86024C6.99106 3.61883 7.29215 4.34634 7.82809 4.88274C8.36403 5.41914 9.09091 5.72049 9.84884 5.72049H37.2435L0.838081 42.1111C0.572377 42.377 0.361609 42.6927 0.217811 43.0402C0.0740122 43.3877 0 43.7601 0 44.1361C0 44.5122 0.0740122 44.8846 0.217811 45.2321C0.361609 45.5796 0.572377 45.8953 0.838081 46.1612C1.10379 46.4271 1.41922 46.6381 1.76638 46.782C2.11354 46.9259 2.48563 47 2.86139 47C3.23715 47 3.60924 46.9259 3.9564 46.782C4.30356 46.6381 4.619 46.4271 4.8847 46.1612L41.2844 9.76487V37.1832C41.2844 37.9417 41.5855 38.6693 42.1215 39.2057C42.6574 39.7421 43.3843 40.0434 44.1422 40.0434C44.9001 40.0434 45.627 39.7421 46.163 39.2057C46.6989 38.6693 47 37.9417 47 37.1832V2.86024Z" fill="#F4F4F4"/>
+					</g>
+				</svg>
+			</a>
+			<div class="section-events__cards" >
+				<div class="slider-events__card" >
+					<a href="#">
+						<img data-src="images/events/img.webp" alt="img">
+					</a>
+					<div class="slider-events__card-content" >
+						<div class="slider-events__card-date" >
+							<div class="slider-events__card-box">
+								<span>20.09</span>
+								<time datetime="23:00/06:00">23:00-06:00</time>
+							</div>
+							<a class="link-arrow link-transfer" href="#">
+								Подробнее
+								<svg width="11" height="11" viewBox="0 0 11 11" fill="none">
+									<g>
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M11 0.669419C11 0.491878 10.9295 0.321609 10.8041 0.196068C10.6787 0.070528 10.5085 0 10.3312 0H2.30505C2.12766 0 1.95754 0.070528 1.83211 0.196068C1.70667 0.321609 1.63621 0.491878 1.63621 0.669419C1.63621 0.846959 1.70667 1.01723 1.83211 1.14277C1.95754 1.26831 2.12766 1.33884 2.30505 1.33884H8.71657L0.196147 9.85579C0.133961 9.91803 0.0846319 9.99192 0.050977 10.0732C0.017322 10.1546 0 10.2417 0 10.3297C0 10.4178 0.017322 10.5049 0.050977 10.5862C0.0846319 10.6676 0.133961 10.7414 0.196147 10.8037C0.258333 10.8659 0.332159 10.9153 0.413409 10.949C0.494659 10.9827 0.581743 11 0.669687 11C0.757632 11 0.844715 10.9827 0.925965 10.949C1.00722 10.9153 1.08104 10.8659 1.14323 10.8037L9.66232 2.28539V8.70244C9.66232 8.87998 9.73278 9.05025 9.85821 9.17579C9.98365 9.30133 10.1538 9.37186 10.3312 9.37186C10.5085 9.37186 10.6787 9.30133 10.8041 9.17579C10.9295 9.05025 11 8.87998 11 8.70244V0.669419Z" fill="#F4F4F4"/>
+									</g>
+								</svg>
+							</a>
+						</div>
+						<div class="slider-events__card-desc" >
+							<a href="#">
+								<h5>ВЕЧЕРИНКА DOLLS AIRLINES</h5>
+							</a>
+							<p>Пристегните ремни, Вас ждёт незабываемый полёт с лучшими «стюардессами» нашего заведения. Берите друзей и отправляетесь в непредсказуемое путешествие с Dolls Men’s Club!</p>
+						</div>
+					</div>
+				</div>
+				<div class="slider-events__card" >
+					<a href="#">
+						<img data-src="images/events/img.webp" alt="img">
+					</a>
+					<div class="slider-events__card-content" >
+						<div class="slider-events__card-date" >
+							<div class="slider-events__card-box">
+								<span>20.09</span>
+								<time datetime="23:00/06:00">23:00-06:00</time>
+							</div>
+							<a class="link-arrow link-transfer" href="#">
+								Подробнее
+								<svg width="11" height="11" viewBox="0 0 11 11" fill="none">
+									<g>
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M11 0.669419C11 0.491878 10.9295 0.321609 10.8041 0.196068C10.6787 0.070528 10.5085 0 10.3312 0H2.30505C2.12766 0 1.95754 0.070528 1.83211 0.196068C1.70667 0.321609 1.63621 0.491878 1.63621 0.669419C1.63621 0.846959 1.70667 1.01723 1.83211 1.14277C1.95754 1.26831 2.12766 1.33884 2.30505 1.33884H8.71657L0.196147 9.85579C0.133961 9.91803 0.0846319 9.99192 0.050977 10.0732C0.017322 10.1546 0 10.2417 0 10.3297C0 10.4178 0.017322 10.5049 0.050977 10.5862C0.0846319 10.6676 0.133961 10.7414 0.196147 10.8037C0.258333 10.8659 0.332159 10.9153 0.413409 10.949C0.494659 10.9827 0.581743 11 0.669687 11C0.757632 11 0.844715 10.9827 0.925965 10.949C1.00722 10.9153 1.08104 10.8659 1.14323 10.8037L9.66232 2.28539V8.70244C9.66232 8.87998 9.73278 9.05025 9.85821 9.17579C9.98365 9.30133 10.1538 9.37186 10.3312 9.37186C10.5085 9.37186 10.6787 9.30133 10.8041 9.17579C10.9295 9.05025 11 8.87998 11 8.70244V0.669419Z" fill="#F4F4F4"/>
+									</g>
+								</svg>
+							</a>
+						</div>
+						<div class="slider-events__card-desc" >
+							<a href="#">
+								<h5>ВЕЧЕРИНКА DOLLS AIRLINES</h5>
+							</a>
+							<p>Пристегните ремни, Вас ждёт незабываемый полёт с лучшими «стюардессами» нашего заведения. Берите друзей и отправляетесь в непредсказуемое путешествие с Dolls Men’s Club!</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="main-hall" >
+		<div class="main-hall__inner" >
+			<div class="main-hall__box" >
+				<div class="container" data-da=".main-hall,1349.98,0" >
+					<div class="main-hall__headers" >
+						<h2>основной зал</h2>
+						<a class="link-arrow" data-da=".main-hall,479.98,2" href="#" >
+							Забронировать
+							<svg width="11" height="12" viewBox="0 0 11 12" fill="none">
+								<g>
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M11 1.16942C11 0.991878 10.9295 0.821609 10.8041 0.696068C10.6787 0.570528 10.5085 0.5 10.3312 0.5H2.30505C2.12766 0.5 1.95754 0.570528 1.83211 0.696068C1.70667 0.821609 1.63621 0.991878 1.63621 1.16942C1.63621 1.34696 1.70667 1.51723 1.83211 1.64277C1.95754 1.76831 2.12766 1.83884 2.30505 1.83884H8.71657L0.196147 10.3558C0.133961 10.418 0.0846319 10.4919 0.050977 10.5732C0.017322 10.6546 0 10.7417 0 10.8297C0 10.9178 0.017322 11.0049 0.050977 11.0862C0.0846319 11.1676 0.133961 11.2414 0.196147 11.3037C0.258333 11.3659 0.332159 11.4153 0.413409 11.449C0.494659 11.4827 0.581743 11.5 0.669687 11.5C0.757632 11.5 0.844715 11.4827 0.925965 11.449C1.00722 11.4153 1.08104 11.3659 1.14323 11.3037L9.66232 2.78539V9.20244C9.66232 9.37998 9.73278 9.55025 9.85821 9.67579C9.98365 9.80133 10.1538 9.87186 10.3312 9.87186C10.5085 9.87186 10.6787 9.80133 10.8041 9.67579C10.9295 9.55025 11 9.37998 11 9.20244V1.16942Z" fill="#F4F4F4"/>
+								</g>
+							</svg>
+						</a>
+					</div>
+				</div>
+				<div class="main-hall__content" >
+					<a href="#" >
+						<img class="_cursor" src="images/img2.webp" alt="img">
+					</a>
+				</div>
+			</div>
+			<div class="main-hall__box" >
+				<div class="main-hall__content" >
+					<a href="#" >
+						<img class="_cursor" src="images/img1.webp" alt="img">
+					</a>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="private-hall" >
+		<div class="private-hall__inner" >
+			<div class="container" >
+				<div class="private-hall__headers" >
+					<h2 >Lorem ipsum dolor sit пару слов про приватные залы</h2>
+					<a class="link-arrow" data-da=".private-hall__inner,479.98,2" href="#" >
+						Забронировать
+						<svg width="11" height="12" viewBox="0 0 11 12" fill="none">
+							<g>
+								<path fill-rule="evenodd" clip-rule="evenodd" d="M11 1.16942C11 0.991878 10.9295 0.821609 10.8041 0.696068C10.6787 0.570528 10.5085 0.5 10.3312 0.5H2.30505C2.12766 0.5 1.95754 0.570528 1.83211 0.696068C1.70667 0.821609 1.63621 0.991878 1.63621 1.16942C1.63621 1.34696 1.70667 1.51723 1.83211 1.64277C1.95754 1.76831 2.12766 1.83884 2.30505 1.83884H8.71657L0.196147 10.3558C0.133961 10.418 0.0846319 10.4919 0.050977 10.5732C0.017322 10.6546 0 10.7417 0 10.8297C0 10.9178 0.017322 11.0049 0.050977 11.0862C0.0846319 11.1676 0.133961 11.2414 0.196147 11.3037C0.258333 11.3659 0.332159 11.4153 0.413409 11.449C0.494659 11.4827 0.581743 11.5 0.669687 11.5C0.757632 11.5 0.844715 11.4827 0.925965 11.449C1.00722 11.4153 1.08104 11.3659 1.14323 11.3037L9.66232 2.78539V9.20244C9.66232 9.37998 9.73278 9.55025 9.85821 9.67579C9.98365 9.80133 10.1538 9.87186 10.3312 9.87186C10.5085 9.87186 10.6787 9.80133 10.8041 9.67579C10.9295 9.55025 11 9.37998 11 9.20244V1.16942Z" fill="#F4F4F4"/>
+							</g>
+						</svg>
+					</a>
+				</div>
+			</div>
+			<div class="private-hall__wrap" >
+				<div class="private-hall__box container-left" >
+					<a class="_cursor" href="#">
+						<img src="images/poster.webp" alt="img">
+					</a>
+					<a class="_cursor" href="#">
+						<img src="images/poster.webp" alt="img">
+					</a>
+					<a class="_cursor" href="#">
+						<img src="images/poster.webp" alt="img">
+					</a>
+					<a class="_cursor" href="#">
+						<img src="images/poster.webp" alt="img">
+					</a>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="karaoke-hall" >
+		<div class="karaoke-hall__inner" >
+			<div class="container" >
+				<div class="karaoke-hall__headers" >
+					<h2 >караоке зал</h2>
+					<a class="link-arrow" data-da=".karaoke-hall__inner,479.98,2" href="#" >
+						Забронировать
+						<svg width="11" height="12" viewBox="0 0 11 12" fill="none">
+							<g>
+								<path fill-rule="evenodd" clip-rule="evenodd" d="M11 1.16942C11 0.991878 10.9295 0.821609 10.8041 0.696068C10.6787 0.570528 10.5085 0.5 10.3312 0.5H2.30505C2.12766 0.5 1.95754 0.570528 1.83211 0.696068C1.70667 0.821609 1.63621 0.991878 1.63621 1.16942C1.63621 1.34696 1.70667 1.51723 1.83211 1.64277C1.95754 1.76831 2.12766 1.83884 2.30505 1.83884H8.71657L0.196147 10.3558C0.133961 10.418 0.0846319 10.4919 0.050977 10.5732C0.017322 10.6546 0 10.7417 0 10.8297C0 10.9178 0.017322 11.0049 0.050977 11.0862C0.0846319 11.1676 0.133961 11.2414 0.196147 11.3037C0.258333 11.3659 0.332159 11.4153 0.413409 11.449C0.494659 11.4827 0.581743 11.5 0.669687 11.5C0.757632 11.5 0.844715 11.4827 0.925965 11.449C1.00722 11.4153 1.08104 11.3659 1.14323 11.3037L9.66232 2.78539V9.20244C9.66232 9.37998 9.73278 9.55025 9.85821 9.67579C9.98365 9.80133 10.1538 9.87186 10.3312 9.87186C10.5085 9.87186 10.6787 9.80133 10.8041 9.67579C10.9295 9.55025 11 9.37998 11 9.20244V1.16942Z" fill="#F4F4F4"/>
+							</g>
+						</svg>
+					</a>
+				</div>
+			</div>
+			<div class="karaoke-hall__wrap" >
+				<div class="karaoke-hall__box container-right" >
+					<a class="_cursor" href="#">
+						<img src="images/poster.webp" alt="img">
+					</a>
+					<a class="_cursor" href="#">
+						<img src="images/poster.webp" alt="img">
+					</a>
+					<a class="_cursor" href="#">
+						<img src="images/poster.webp" alt="img">
+					</a>
+					<a class="_cursor" href="#">
+						<img src="images/poster.webp" alt="img">
+					</a>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="club-card" >
+		<div class="container" >
+			<div class="club-card__inner" >
+				<div class="club-card__info" >
+					<h2>Клубная карта</h2>
+					<p>В настоящее время мы ушли от физических пластиковых карт, наличие таких карт приносит много неудобств их обладателям. Карты стали виртуальными, достаточно считать Qr-код, пройти быструю регистрацию и УРА, Вы стали счастливым обладателем клубной карты!</p>
+					<a class="link-arrow" href="#">
+						Получить карту
+						<svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+							<g>
+								<path fill-rule="evenodd" clip-rule="evenodd" d="M20 1.21712C20 0.894323 19.8719 0.584743 19.6438 0.356488C19.4158 0.128233 19.1064 0 18.7839 0H4.191C3.86847 0 3.55916 0.128233 3.3311 0.356488C3.10304 0.584743 2.97492 0.894323 2.97492 1.21712C2.97492 1.53993 3.10304 1.84951 3.3311 2.07776C3.55916 2.30602 3.86847 2.43425 4.191 2.43425H15.8483L0.35663 17.9196C0.243565 18.0328 0.153876 18.1671 0.0926854 18.315C0.0314946 18.4628 0 18.6213 0 18.7813C0 18.9414 0.0314946 19.0998 0.0926854 19.2477C0.153876 19.3956 0.243565 19.5299 0.35663 19.6431C0.469696 19.7562 0.603925 19.846 0.751653 19.9072C0.899381 19.9685 1.05771 20 1.21761 20C1.37751 20 1.53585 19.9685 1.68357 19.9072C1.8313 19.846 1.96553 19.7562 2.0786 19.6431L17.5678 4.15526V15.8226C17.5678 16.1454 17.696 16.455 17.924 16.6833C18.1521 16.9115 18.4614 17.0397 18.7839 17.0397C19.1064 17.0397 19.4158 16.9115 19.6438 16.6833C19.8719 16.455 20 16.1454 20 15.8226V1.21712Z" fill="#F4F4F4"/>
+							</g>
+						</svg>
+					</a>
+					<dl class="club-card__list" >
+						<div class="club-card__list-box" >
+							<dt>01</dt>
+							<dd>Доступна для всех гостей</dd>
+						</div>
+						<div class="club-card__list-box" >
+							<dt>02</dt>
+							<dd>Вся история вечера у Вас на ладони</dd>
+						</div>
+						<div class="club-card__list-box" >
+							<dt>03</dt>
+							<dd>Мгновенная связь с руководством клуба</dd>
+						</div>
+						<div class="club-card__list-box" >
+							<dt>04</dt>
+							<dd>Свежие новости и откровенный ТГ-канал о жизни клуба</dd>
+						</div> 
+						<div class="club-card__list-box" >
+							<dt>05</dt>
+							<dd>Скидка растет с каждым походом в клуб.</dd>
+						</div>
+					</dl>
+				</div>
+				<div class="club-card__copy" >
+					<img data-src="images/club-cardqr.png" alt="img">
+					<span>Чтобы стать обладателем клубной карты, достаточно считать Qr-код!</span>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="certificate" >
+		<div class="container" >
+			<div class="certificate__inner" >
+				<img data-src="images/certificate/certificate-img.webp" data-da=".certificate__info,1129.98,0" alt="img">
+				<div class="certificate__info" >
+					<div class="certificate__info-desc" data-da=".certificate__inner,1129.98,0" >
+						<h2>Подарочный сертификат</h2>
+						<p>Текст про сертификат lorem ipsum dolor sit amet consectetur. Nisl vitae cursus quam neque porttitor nulla suspendisse enim. Pharetra non elit diam augue sit augue arcu arcu. Ipsum cras at eu facilisi tellus fermentum at dis a. Volutpat lacinia sit integer sollicitudin. Praesent auctor augue cras dolor tempus nibh.</p>
+					</div>
+					<div class="certificate__info-price" >
+						<span>от 5000 ₽</span>
+						<a class="link-arrow" href="#">
+							Заказать
+							<svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+								<g>
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M24 1.46055C24 1.07319 23.8463 0.701692 23.5726 0.427785C23.2989 0.153879 22.9277 0 22.5407 0H5.02919C4.64217 0 4.27099 0.153879 3.99732 0.427785C3.72365 0.701692 3.5699 1.07319 3.5699 1.46055C3.5699 1.84791 3.72365 2.21941 3.99732 2.49331C4.27099 2.76722 4.64217 2.9211 5.02919 2.9211H19.018L0.427956 21.5035C0.292277 21.6393 0.184651 21.8005 0.111222 21.978C0.0377935 22.1554 0 22.3456 0 22.5376C0 22.7297 0.0377935 22.9198 0.111222 23.0972C0.184651 23.2747 0.292277 23.4359 0.427956 23.5717C0.563635 23.7075 0.72471 23.8152 0.901983 23.8887C1.07926 23.9622 1.26926 24 1.46114 24C1.65302 24 1.84302 23.9622 2.02029 23.8887C2.19756 23.8152 2.35864 23.7075 2.49432 23.5717L21.0814 4.98632V18.9871C21.0814 19.3745 21.2352 19.746 21.5088 20.0199C21.7825 20.2938 22.1537 20.4477 22.5407 20.4477C22.9277 20.4477 23.2989 20.2938 23.5726 20.0199C23.8463 19.746 24 19.3745 24 18.9871V1.46055Z" fill="#F4F4F4"/>
+								</g>
+							</svg>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<div class="block-publication" >
+		<div class="container" >
+			<a class="link-arrow" href="#">
+				Публикации
+				<svg width="47" height="47" viewBox="0 0 47 47" fill="none">
+					<g>
+						<path fill-rule="evenodd" clip-rule="evenodd" d="M47 2.86024C47 2.10166 46.6989 1.37415 46.163 0.837746C45.627 0.301347 44.9001 0 44.1422 0H9.84884C9.09091 0 8.36403 0.301347 7.82809 0.837746C7.29215 1.37415 6.99106 2.10166 6.99106 2.86024C6.99106 3.61883 7.29215 4.34634 7.82809 4.88274C8.36403 5.41914 9.09091 5.72049 9.84884 5.72049H37.2435L0.838081 42.1111C0.572377 42.377 0.361609 42.6927 0.217811 43.0402C0.0740122 43.3877 0 43.7601 0 44.1361C0 44.5122 0.0740122 44.8846 0.217811 45.2321C0.361609 45.5796 0.572377 45.8953 0.838081 46.1612C1.10379 46.4271 1.41922 46.6381 1.76638 46.782C2.11354 46.9259 2.48563 47 2.86139 47C3.23715 47 3.60924 46.9259 3.9564 46.782C4.30356 46.6381 4.619 46.4271 4.8847 46.1612L41.2844 9.76487V37.1832C41.2844 37.9417 41.5855 38.6693 42.1215 39.2057C42.6574 39.7421 43.3843 40.0434 44.1422 40.0434C44.9001 40.0434 45.627 39.7421 46.163 39.2057C46.6989 38.6693 47 37.9417 47 37.1832V2.86024Z" fill="#F4F4F4"/>
+					</g>
+				</svg>
+			</a>
+			<div class="block-publication__cards" >
+				<article class="publication__card" >
+					<a href="#" >
+						<img data-src="images/publications/img1.webp" alt="img">
+						<h4>Lorem ipsum dolor sit amet consectetur</h4>
+						<p>Пристегните ремни, Вас ждёт незабываемый полёт с лучшими «стюардессами» нашего заведения. Берите друзей и отправляетесь в непредсказуемое путешествие с Dolls Men's Club!</p>
+					</a>
+				</article>
+				<article class="publication__card" >
+					<a href="#" >
+						<img data-src="images/publications/img1.webp" alt="img">
+						<h4>Lorem ipsum dolor sit amet consectetur</h4>
+						<p>Пристегните ремни, Вас ждёт незабываемый полёт с лучшими «стюардессами» нашего заведения. Берите друзей и отправляетесь в непредсказуемое путешествие с Dolls Men's Club!</p>
+					</a>
+				</article>
+				<article class="publication__card" >
+					<a href="#" >
+						<img data-src="images/publications/img1.webp" alt="img">
+						<h4>Lorem ipsum dolor sit amet consectetur</h4>
+						<p>Пристегните ремни, Вас ждёт незабываемый полёт с лучшими «стюардессами» нашего заведения. Берите друзей и отправляетесь в непредсказуемое путешествие с Dolls Men's Club!</p>
+					</a>
+				</article>
+			</div>
+		</div>
+	</div>
+	<div class="widget" style="background-color:#141414;" >
+		<div class="container" ></div>
+	</div>
+	<form class="form" action="#">
+		<div class="container" >
+			<div class="form__inner" >
+				<h3 class="form__title title" >Обратная связь</h3>
+				<div class="form__items" >
+					<div class="form__item" >
+						<input type="text" name="Имя" required autocomplete="off" placeholder="Ваше имя">
+					</div>
+					<div class="form__item" >
+						<input id="contactInput" type="text" name="Контакт" required autocomplete="off" placeholder="Почта или телефон">
+					</div>
+				</div>
+				<textarea required autocomplete="off" placeholder="Напишите ваше сообщение" ></textarea>
+			</div>
+			<span class="form__desc" >Нажимая кнопку “Отправить”, вы соглашаетесь с обработкой ваших персональных данных</span>
+			<button class="form__btn link-arrow" type="submit" >
+				Отправить
+				<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+					<g clip-path="url(#clip0_536_213)">
+						<path fill-rule="evenodd" clip-rule="evenodd" d="M24 1.46055C24 1.07319 23.8463 0.701692 23.5726 0.427785C23.2989 0.153879 22.9277 0 22.5407 0H5.02919C4.64217 0 4.27099 0.153879 3.99732 0.427785C3.72365 0.701692 3.5699 1.07319 3.5699 1.46055C3.5699 1.84791 3.72365 2.21941 3.99732 2.49331C4.27099 2.76722 4.64217 2.9211 5.02919 2.9211H19.018L0.427956 21.5035C0.292277 21.6393 0.184651 21.8005 0.111222 21.978C0.0377935 22.1554 0 22.3456 0 22.5376C0 22.7297 0.0377935 22.9198 0.111222 23.0972C0.184651 23.2747 0.292277 23.4359 0.427956 23.5717C0.563635 23.7075 0.72471 23.8152 0.901983 23.8887C1.07926 23.9622 1.26926 24 1.46114 24C1.65302 24 1.84302 23.9622 2.02029 23.8887C2.19756 23.8152 2.35864 23.7075 2.49432 23.5717L21.0814 4.98632V18.9871C21.0814 19.3745 21.2352 19.746 21.5088 20.0199C21.7825 20.2938 22.1537 20.4477 22.5407 20.4477C22.9277 20.4477 23.2989 20.2938 23.5726 20.0199C23.8463 19.746 24 19.3745 24 18.9871V1.46055Z" fill="#F4F4F4"/>
+					</g>
+				</svg>
+			</button>
+		</div>
+	</form>
+</main>
+<footer class="footer" >
+	<div class="container" >
+		<div class="footer__inner" >
+			<div class="footer__items" >
+				<div class="footer__item-top" >
+					<nav class="footer__menu menu-footer " >
+						<ul class="menu-footer__list" >
+							<li ><a href="about.html">О клубе</a></li>
+							<li ><a href="girls.html">Девушки</a></li>
+							<li ><a href="events.html">События</a></li>
+							<li ><a href="order.html">Заказ стриптиза</a></li>
+							<li ><a href="publications.html">Публикации</a></li>
+						</ul>
+					</nav>
+					<span class="footer__item-street" >Кемерово, Советский 23</span>
+					<time class="footer__item-time" datetime="22:00/6:00">Ежедневно с 22:00 до 6:00</time>
+					<div class="footer__item-box" data-da=".footer__bottom,991.98,0" >
+						<a class="logo" href="#" >
+							<img class="logo__img" src="images/logo.svg" alt="logo">
+						</a>
+						<p class="footer__item-desc" >Мужской клуб в Кемерово «Men's Club DOLLS» &copy; ООО «ДНК»., 2017 - 2024 Все права защищены.</p>
+					</div>
+				</div>
+				<div class="footer__item-bottom" data-da=".footer__item-top,991.98,1" >
+					<a class="footer__item-phone" href="tel:+73842771771">771-771</a>
+					<div class="footer__item-socials" >
+						<a class="footer__item-social link-arrow" href="#" target="_blank">
+							Telegram
+							<svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+								<g>
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M24 1.46055C24 1.07319 23.8463 0.701692 23.5726 0.427785C23.2989 0.153879 22.9277 0 22.5407 0H5.02919C4.64217 0 4.27099 0.153879 3.99732 0.427785C3.72365 0.701692 3.5699 1.07319 3.5699 1.46055C3.5699 1.84791 3.72365 2.21941 3.99732 2.49331C4.27099 2.76722 4.64217 2.9211 5.02919 2.9211H19.018L0.427956 21.5035C0.292277 21.6393 0.184651 21.8005 0.111222 21.978C0.0377935 22.1554 0 22.3456 0 22.5376C0 22.7297 0.0377935 22.9198 0.111222 23.0972C0.184651 23.2747 0.292277 23.4359 0.427956 23.5717C0.563635 23.7075 0.72471 23.8152 0.901983 23.8887C1.07926 23.9622 1.26926 24 1.46114 24C1.65302 24 1.84302 23.9622 2.02029 23.8887C2.19756 23.8152 2.35864 23.7075 2.49432 23.5717L21.0814 4.98632V18.9871C21.0814 19.3745 21.2352 19.746 21.5088 20.0199C21.7825 20.2938 22.1537 20.4477 22.5407 20.4477C22.9277 20.4477 23.2989 20.2938 23.5726 20.0199C23.8463 19.746 24 19.3745 24 18.9871V1.46055Z" fill="#F4F4F4"/>
+								</g>
+							</svg>
+						</a>
+						<a class="footer__item-social link-arrow" href="#" target="_blank">
+							Whatsapp
+							<svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+								<g>
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M24 1.46055C24 1.07319 23.8463 0.701692 23.5726 0.427785C23.2989 0.153879 22.9277 0 22.5407 0H5.02919C4.64217 0 4.27099 0.153879 3.99732 0.427785C3.72365 0.701692 3.5699 1.07319 3.5699 1.46055C3.5699 1.84791 3.72365 2.21941 3.99732 2.49331C4.27099 2.76722 4.64217 2.9211 5.02919 2.9211H19.018L0.427956 21.5035C0.292277 21.6393 0.184651 21.8005 0.111222 21.978C0.0377935 22.1554 0 22.3456 0 22.5376C0 22.7297 0.0377935 22.9198 0.111222 23.0972C0.184651 23.2747 0.292277 23.4359 0.427956 23.5717C0.563635 23.7075 0.72471 23.8152 0.901983 23.8887C1.07926 23.9622 1.26926 24 1.46114 24C1.65302 24 1.84302 23.9622 2.02029 23.8887C2.19756 23.8152 2.35864 23.7075 2.49432 23.5717L21.0814 4.98632V18.9871C21.0814 19.3745 21.2352 19.746 21.5088 20.0199C21.7825 20.2938 22.1537 20.4477 22.5407 20.4477C22.9277 20.4477 23.2989 20.2938 23.5726 20.0199C23.8463 19.746 24 19.3745 24 18.9871V1.46055Z" fill="#F4F4F4"/>
+								</g>
+							</svg>
+						</a>
+						<a class="footer__item-social link-arrow" href="#" target="_blank">
+							Vkontakte
+							<svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+								<g>
+									<path fill-rule="evenodd" clip-rule="evenodd" d="M24 1.46055C24 1.07319 23.8463 0.701692 23.5726 0.427785C23.2989 0.153879 22.9277 0 22.5407 0H5.02919C4.64217 0 4.27099 0.153879 3.99732 0.427785C3.72365 0.701692 3.5699 1.07319 3.5699 1.46055C3.5699 1.84791 3.72365 2.21941 3.99732 2.49331C4.27099 2.76722 4.64217 2.9211 5.02919 2.9211H19.018L0.427956 21.5035C0.292277 21.6393 0.184651 21.8005 0.111222 21.978C0.0377935 22.1554 0 22.3456 0 22.5376C0 22.7297 0.0377935 22.9198 0.111222 23.0972C0.184651 23.2747 0.292277 23.4359 0.427956 23.5717C0.563635 23.7075 0.72471 23.8152 0.901983 23.8887C1.07926 23.9622 1.26926 24 1.46114 24C1.65302 24 1.84302 23.9622 2.02029 23.8887C2.19756 23.8152 2.35864 23.7075 2.49432 23.5717L21.0814 4.98632V18.9871C21.0814 19.3745 21.2352 19.746 21.5088 20.0199C21.7825 20.2938 22.1537 20.4477 22.5407 20.4477C22.9277 20.4477 23.2989 20.2938 23.5726 20.0199C23.8463 19.746 24 19.3745 24 18.9871V1.46055Z" fill="#F4F4F4"/>
+								</g>
+							</svg>
+						</a>
+					</div>
+				</div>
+			</div>
+			<div class="footer__bottom" >
+				<p class="footer__bottom-copy">Информация на сайте не является публичной офертой, сайт не содержит рекламных материалов, размещенные на сайте материалы носят информативный характер согласно Постановлению Правительства РФ от 4.10.2012 №1006</p>
+			</div>
+		</div>
+	</div> 
+</footer>
+</div>
+
+	<script src="js/main.min.js"></script>
+</body>
+</html>
